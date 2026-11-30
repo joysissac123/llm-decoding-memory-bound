@@ -1,0 +1,4 @@
+format,weight_bytes_per_token_MB,peak_rss_MiB_depth_128,peak_rss_MiB_depth_2048,peak_rss_MiB_depth_8192
+FP16,988.2,1281,1386,1684
+Q8_0,525.1,718,825,1150
+Q4_K_M,391.86,571,679,1004
